@@ -1,0 +1,288 @@
+html {
+  box-sizing: border-box;
+}
+
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+:root {
+  --amarillo-porsche: #E2B55A;
+  --rojo-porsche: #B12B28;
+}
+
+body {
+  background-image: url("../img/yukon-wallpaper2.jpg");
+  padding: 0;
+  margin: 0;
+}
+
+.navbar {
+  font-family: Roboto;
+}
+
+.fondo-negro {
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+}
+
+.nav-item {
+  margin: 0 1%;
+}
+
+.nav-item:hover {
+  color: var(--rojo-porsche);
+}
+
+.contenedor {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.contenido-principal {
+  width: 100%;
+  margin-top: 2%;
+}
+
+.contenido-principal__titulo {
+  font-family: Roboto;
+  margin-right: 20%;
+}
+
+.contenido-principal__texto {
+  width: 100%;
+  text-align: left;
+}
+
+.contenido-principal__descripcion {
+  margin-bottom: 20%;
+  font-weight: bold;
+  font-family: Roboto;
+  text-align: center;
+}
+
+.texto {
+  margin: 2% 15%;
+  font-family: Roboto;
+}
+
+h1, h2 {
+  font-family: Roboto;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  margin: 2% 0;
+  gap: 3%;
+  padding-bottom: 2%;
+}
+
+.card-img {
+  margin: auto 0;
+}
+
+.foto {
+  border: solid 3px black;
+  width: 75%;
+}
+
+.redes {
+  margin: 2% 0;
+  text-align: center;
+}
+
+.icon-link {
+  font-size: 20px;
+  color: black;
+  margin: 0 2%;
+  list-style: none;
+  text-decoration: none;
+}
+
+.icon-link:hover {
+  color: var(--rojo-porsche);
+}
+
+.video-fondo {
+  position: absolute;
+  z-index: -1;
+  opacity: 0.3;
+  width: 100%;
+}
+
+.mis-conocimientos {
+  display: flex;
+  margin-top: 5%;
+  margin-bottom: 2%;
+}
+
+.imagen {
+  margin: 0 2%;
+}
+
+.header {
+  text-align: center;
+  margin: 1% 0;
+}
+
+.header__list {
+  list-style: none;
+  display: grid;
+}
+
+.header__list--link {
+  margin: 0.5% 0;
+  font-family: Roboto;
+  color: black;
+  text-decoration: none;
+}
+
+.header__list--link:hover {
+  color: var(--rojo-porsche);
+}
+
+/*MEDIA QUERY TABLET MIN*/
+
+@media (min-width: 768px) {
+  .contenido-principal {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+  }
+
+  .header__list {
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+  }
+
+  .header__list--link {
+    margin: 0 2%;
+  }
+
+  .contenido-principal__titulo {
+    text-align: center;
+    margin: 2% 0;
+  }
+
+  .foto {
+    align-items: center;
+  }
+
+  .contenedor {
+    width: 95%;
+    margin: 0 auto;
+  }
+
+  .subtitulo {
+    display: flex;
+    margin: 7% 7.5% 3%;
+    font-family: Roboto;
+  }
+}
+
+/*MEDIA QUERY TABLET MAX*/
+
+@media (max-width: 768px) {
+  .foto {
+      width: 90%;
+  }
+
+  .cards {
+      flex-direction: column;
+      align-items: center;
+  }
+
+  .card {
+      margin-bottom: 2%;
+  }
+
+  .mis-conocimientos {
+      display: block;
+      text-align: center;
+      align-items: center;
+  }
+
+  .contenido-principal__titulo {
+    text-align: center;
+    margin: 0;
+  }
+
+  .contenido-principal {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    width: 100%;
+  }
+
+  .contenedor {
+    width: 100%;
+  }
+
+  .subtitulo {
+    text-align: center;
+    font-family: Roboto;
+    text-decoration: underline;
+    margin: 5% 0;
+  }
+}
+
+/*MEDIA QUERY TELÉFONO*/
+
+@media (max-width: 480px) {
+  .contenido-principal, .texto {
+      text-align: center;
+  }
+
+  .contenido-principal {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+
+  .foto {
+      width: 95%;
+      align-items: center;
+  }
+
+  .mis-conocimientos {
+      display: block;
+      text-align: center;
+      align-items: center;
+  }
+
+  .redes {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+  }
+
+  .texto {
+    margin: 6% 0;
+  }
+
+  .contenido-principal__titulo {
+    text-align: center;
+    margin: 0;
+  }
+
+  .contenedor {
+    width: 85%;
+  }
+
+  .diploma {
+    margin: 0 15%;
+  }
+
+  .subtitulo {
+    text-align: center;
+    font-family: Roboto;
+    text-decoration: underline;
+  }
+}
+
+.proyectos {
+  text-align: center;
+  margin-top: 5%;
+}
