@@ -1,0 +1,74 @@
+[
+    {
+        "id": 1,
+        "title": "Locos X Formula E",
+        "image": "logo 2024.png",
+        "shortDescription": "Sitio web sobre mi canal de YouTube 'Locos X Formula E'.",
+        "link": "https://website-locosxformulae-v2.onrender.com",
+        "description": {
+            "summary": "Sitio web del canal de YouTube que administro, 'Locos X Formula E'. Allí publiqué noticias, datos y tablas de posiciones de diferentes categorías del automovilismo.",
+            "objectives": "Mi objetivo era difundir de mejor manera mi canal con el sitio web para hacer que tanto fanáticos como aficionados del automovilismo tengan un buen lugar para informarse con información sencilla y fácil de entender.",
+            "technologies": [
+                {
+                    "name": "HTML y CSS",
+                    "text": "Para la estructura básica del sitio web."
+                },
+                {
+                    "name": "Bootstrap",
+                    "text": "Utilicé mucho Bootstrap como biblioteca de CSS para poder hacer un sitio web más dinámico y atractivo."
+                }
+            ]
+        }
+    },
+
+    {
+        "id": 2,
+        "title": "Streang",
+        "image": "streang-logo-v2.png",
+        "shortDescription": "",
+        "description": {
+            "summary": "",
+            "objectives": "",
+            "technologies": [
+                {
+                    "name": "",
+                    "text": ""
+                }
+            ]
+        }
+    },
+
+    {
+        "id": 3,
+        "title": "Recetas App",
+        "image": "recetas-app-logo.jpg",
+        "shortDescription": "",
+        "description": {
+            "summary": "",
+            "objectives": "",
+            "technologies": [
+                {
+                    "name": "",
+                    "text": ""
+                }
+            ]
+        }
+    },
+
+    {
+        "id": 4,
+        "title": "Mercado Liebre",
+        "image": "logo-mercado-liebre2.jpg",
+        "shortDescription": "",
+        "description": {
+            "summary": "",
+            "objectives": "",
+            "technologies": [
+                {
+                    "name": "",
+                    "text": ""
+                }
+            ]
+        }
+    }
+]

@@ -142,6 +142,15 @@ h1, h2 {
   color: var(--rojo-porsche);
 }
 
+.subtitulo {
+  color: var(--rojo-porsche);
+}
+
+.skills {
+  font-family: Roboto;
+  margin: 2% 8%;
+}
+
 /*MEDIA QUERY TABLET MIN*/
 
 @media (min-width: 768px) {
@@ -172,7 +181,7 @@ h1, h2 {
   }
 
   .contenedor {
-    width: 95%;
+    width: 100%;
     margin: 0 auto;
   }
 
@@ -187,7 +196,8 @@ h1, h2 {
 
 @media (max-width: 768px) {
   .foto {
-      width: 90%;
+    width: 90%;
+    margin: 0 5%;
   }
 
   .cards {
@@ -206,8 +216,9 @@ h1, h2 {
   }
 
   .contenido-principal__titulo {
+    font-size: 22px;
     text-align: center;
-    margin: 0;
+    margin: 3%;
   }
 
   .contenido-principal {
@@ -224,8 +235,12 @@ h1, h2 {
   .subtitulo {
     text-align: center;
     font-family: Roboto;
-    text-decoration: underline;
     margin: 5% 0;
+  }
+
+  .skills {
+    text-align: center;
+    margin: 0 5%;
   }
 }
 
@@ -242,8 +257,9 @@ h1, h2 {
   }
 
   .foto {
-      width: 95%;
+      width: 100%;
       align-items: center;
+      margin: 0 auto;
   }
 
   .mis-conocimientos {
@@ -264,7 +280,8 @@ h1, h2 {
 
   .contenido-principal__titulo {
     text-align: center;
-    margin: 0;
+    margin: 3% 0;
+    font-size: 20px;
   }
 
   .contenedor {
@@ -278,7 +295,6 @@ h1, h2 {
   .subtitulo {
     text-align: center;
     font-family: Roboto;
-    text-decoration: underline;
   }
 }
 
