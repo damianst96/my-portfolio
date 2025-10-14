@@ -7,51 +7,17 @@
     <h1 class="contenido-principal__titulo">Mis Proyectos</h1>
 
     <div class="cards">
-        <!--CARD 1-->
-        <div class="card" style="width: 18rem; border: solid 3px black;">
-            <img src="img/logo 2024.png" class="card-img">
-            <div class="card-body">
-              <h4 class="card-title">Locos X Formula E</h4>
-              <!-- <p class="card-text">Página web de mi canal de YouTube.</p> -->
-              <a href="https://github.com/damianst96/website-LocosXFormulaE-v2" target="_blank" class="btn btn-primary">GitHub</a>
-              <a href="https://github.com/damianst96/website-LocosXFormulaE-v2" target="_blank" class="btn btn-primary">Más Info</a>
+          <% for( let i = 0; i < projects.length; i++ ) { %>
+            <div class="card" style="width: 18rem; border: solid 3px black;">
+              <img src="<%= projects[i].image %>" class="card-img" alt="...">
+              <div class="card-body">
+                <h4 class="card-title"><%= projects[i].title %></h4>
+                <p class="card-text"><%= projects[i].shortDescription %></p>
+                <a href="<%= projects[i].github %>" target="_blank" class="btn btn-primary">GitHub</a>
+                <a href="/proyectos/<%= projects[i].id %>" class="btn btn-primary">Más Info</a>
+              </div>
             </div>
-          </div>
-
-          <!--CARD 2-->
-          <div class="card" style="width: 18rem; border: solid 3px black;">
-            <img src="img/streang-logo-v2.png" class="card-img" alt="...">
-            <div class="card-body">
-              <h4 class="card-title">Streang</h4>
-              <!-- <p class="card-text">DESCRIPCIÓN</p> -->
-              <a href="https://github.com/damianst96/grupo_9_Streang" target="_blank" class="btn btn-primary">GitHub</a>
-              <a href="https://github.com/damianst96/grupo_9_Streang" target="_blank" class="btn btn-primary">Más Info</a>
-            </div>
-          </div>
-
-          <!--CARD 3-->
-          <div class="card" style="width: 18rem; border: solid 3px black;">
-            <img src="img/recetas-app-logo.jpg" class="card-img" alt="...">
-            <div class="card-body">
-              <h4 class="card-title">Recetas App</h4>
-              <!-- <p class="card-text">DESCRIPCIÓN</p> -->
-              <a href="https://github.com/damianst96/recetas-app" target="_blank" class="btn btn-primary">GitHub</a>
-              <a href="https://github.com/damianst96/recetas-app" target="_blank" class="btn btn-primary">Más Info</a>
-            </div>
-          </div>
-
-          <!--CARD 4-->
-          <div class="card" style="width: 18rem; border: solid 3px black;">
-            <img src="img/logo-mercado-liebre2.jpg" class="card-img" alt="...">
-            <div class="card-body">
-              <h4 class="card-title">Mercado Liebre</h4>
-              <!-- <p class="card-text">DESCRIPCIÓN</p> -->
-              <a href="https://github.com/damianst96/mercado-liebre" target="_blank" class="btn btn-primary">GitHub</a>
-              <a href="https://github.com/damianst96/mercado-liebre" target="_blank" class="btn btn-primary">Más Info</a>
-            </div>
-          </div>
-
-          </div>
+          <% } %>
     </div>
 
 </html>

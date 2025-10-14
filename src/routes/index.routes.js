@@ -4,24 +4,18 @@ let mainController = require("../controllers/mainController");
 
 /* SPANISH */
 router.get('/', mainController.mainPage);
-
-router.get('/about', mainController.about);
-
-router.get('/projects', mainController.projects);
-
-router.get('/skills', mainController.skills);
-
-router.get('/contact', mainController.contact);
+router.get('/sobremi', mainController.about);
+router.get('/proyectos', mainController.projects);
+router.get('/proyectos/:id', mainController.projectDetail);
+router.get('/habilidades', mainController.skills);
+router.get('/contacto', mainController.contact);
 
 /* ENGLISH */
 router.get('/en', mainController.mainPageEn);
-
-router.get('/about-en', mainController.aboutEn);
-
-router.get('/projects-en', mainController.projectsEn);
-
-router.get('/skills-en', mainController.skillsEn);
-
-router.get('/contact-en', mainController.contactEn);
+router.get('/en/about', mainController.aboutEn);
+router.get('/en/projects', mainController.projectsEn);
+router.get('/en/projects:id', mainController.projectDetailEn);
+router.get('/en/skills', mainController.skillsEn);
+router.get('/en/contact', mainController.contactEn);
 
 module.exports = router;

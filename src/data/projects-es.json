@@ -2,8 +2,9 @@
     {
         "id": 1,
         "title": "Locos X Formula E",
-        "image": "logo 2024.png",
+        "image": "/img/logo 2024.png",
         "shortDescription": "Sitio web sobre mi canal de YouTube 'Locos X Formula E'.",
+        "github": "https://github.com/damianst96/website-LocosXFormulaE-v2",
         "link": "https://website-locosxformulae-v2.onrender.com",
         "description": {
             "summary": "Sitio web del canal de YouTube que administro, 'Locos X Formula E'. Allí publiqué noticias, datos y tablas de posiciones de diferentes categorías del automovilismo.",
@@ -24,14 +25,36 @@
     {
         "id": 2,
         "title": "Streang",
-        "image": "streang-logo-v2.png",
-        "shortDescription": "",
+        "image": "/img/streang-logo-v2.png",
+        "shortDescription": "Plataforma de comercio electrónico sobre videojuegos y consolas.",
+        "github": "https://github.com/damianst96/grupo_9_Streang",
+        "link": "",
         "description": {
-            "summary": "",
-            "objectives": "",
+            "summary": "Streang es una plataforma de comercio electrónico desarrollada como un proyecto en equipo durante un curso de desarrollo full-stack. El sitio permite a los usuarios registrarse y comprar una variedad de productos, tanto digitales como físicos, centrados principalmente en la informática y los videojuegos.",
+            "objectives": "Nuestro objetivo principal era crear un sitio web fácil de usar donde los usuarios pudieran registrarse y acceder a una amplia gama de productos relacionados con la informática y los juegos. La plataforma necesitaba soportar tanto productos digitales como físicos y proporcionar una experiencia de compra fluída.",
             "technologies": [
                 {
-                    "name": "",
+                    "name": "JavaScript",
+                    "text": ""
+                },
+                {
+                    "name": "NodeJS y ExpressJS",
+                    "text": ""
+                },
+                {
+                    "name": "React",
+                    "text": ""
+                },
+                {
+                    "name": "HTML y CSS",
+                    "text": ""
+                },
+                {
+                    "name": "MySQL",
+                    "text": ""
+                },
+                {
+                    "name": "Sequelize",
                     "text": ""
                 }
             ]
@@ -41,15 +64,29 @@
     {
         "id": 3,
         "title": "Recetas App",
-        "image": "recetas-app-logo.jpg",
-        "shortDescription": "",
+        "image": "/img/recetas-app-logo.jpg",
+        "shortDescription": "Plataforma de recetas de cocina, con un servidor de Express y React en el frontend.",
+        "github": "https://github.com/damianst96/recetas-app",
+        "link": "",
         "description": {
             "summary": "",
             "objectives": "",
             "technologies": [
                 {
-                    "name": "",
+                    "name": "JavaScript",
                     "text": ""
+                },
+                {
+                    "name": "React",
+                    "text": ""
+                },
+                {
+                    "name": "HTML y CSS",
+                    "text": ""
+                },
+                {
+                    "name": "ExpressJS",
+                    "text": "Utilicé un servidor en Express para guardar las recetas y cargarlas en la página web."
                 }
             ]
         }
@@ -58,14 +95,16 @@
     {
         "id": 4,
         "title": "Mercado Liebre",
-        "image": "logo-mercado-liebre2.jpg",
+        "image": "/img/logo-mercado-liebre2.jpg",
         "shortDescription": "",
+        "github": "https://github.com/damianst96/mercado-liebre",
+        "link": "https://mercado-liebre-ztrg.onrender.com",
         "description": {
             "summary": "",
             "objectives": "",
             "technologies": [
                 {
-                    "name": "",
+                    "name": "HTML y CSS",
                     "text": ""
                 }
             ]

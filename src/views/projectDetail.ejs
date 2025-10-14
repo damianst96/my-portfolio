@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <%- include('./partials/head') %>
+
+    <%- include('./partials/header') %>
+
+    <main class="contenedor">
+        <div class="contenido-principal">
+            <div class="contenido-principal__texto">
+                <h3 class="texto" style="color: var(--rojo-porsche);"><%= project.title %></h3>
+                <p class="texto"><%= project.description.summary %></p>
+                
+                <h3 class="texto" style="color: var(--rojo-porsche);">Objetivos</h3>
+                <p class="texto"><%= project.description.objectives %></p>
+
+                <div class="texto">
+                    <a href="<%= project.github %>" target="_blank" class="btn btn-primary">GitHub</a>
+                    <a href="<%= project.link %>" target="_blank" class="btn btn-primary">Ir al sitio</a>
+                </div>
+                
+            </div>
+
+            <div>
+                <img class="foto" src="<%= project.image %>">
+            </div>
+            
+        </div>
+
+        <h3 class="subtitulo">Lenguajes utilizados</h3>
+
+        <% for(let i = 0; i < project.description.technologies.length; i++){ %>
+            <div class="skills">
+                <h5 class="skillsTitle"><%= project.description.technologies[i].name %></h5>
+                <p class="skillsDescription"><%= project.description.technologies[i].text %></p>
+            </div>
+        <% } %>
+    
+    </main>
+
+</html>

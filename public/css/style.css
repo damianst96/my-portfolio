@@ -82,6 +82,10 @@ h1, h2 {
   margin: auto 0;
 }
 
+.card-title {
+  font-weight: bold;
+}
+
 .foto {
   border: solid 3px black;
   width: 75%;
