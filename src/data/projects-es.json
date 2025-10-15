@@ -35,27 +35,27 @@
             "technologies": [
                 {
                     "name": "JavaScript",
-                    "text": ""
+                    "text": "Para interacciones dinámicas del lado del cliente."
                 },
                 {
                     "name": "NodeJS y ExpressJS",
-                    "text": ""
+                    "text": "Para manejar la lógica del servidor y los endpoints de la API."
                 },
                 {
                     "name": "React",
-                    "text": ""
+                    "text": "Para construir una interfaz de usuario receptiva e interactiva."
                 },
                 {
                     "name": "HTML y CSS",
-                    "text": ""
+                    "text": "Para la estructura y el estilo de la página web."
                 },
                 {
                     "name": "MySQL",
-                    "text": ""
+                    "text": "Utilizado como base de datos relacional para almacenar información de productos y usuarios."
                 },
                 {
                     "name": "Sequelize",
-                    "text": ""
+                    "text": "Como herramienta de mapeo objeto-relacional (ORM) para la gestión de bases de datos."
                 }
             ]
         }
@@ -74,19 +74,19 @@
             "technologies": [
                 {
                     "name": "JavaScript",
-                    "text": ""
+                    "text": "Para agregarle interactividad al sitio web."
                 },
                 {
                     "name": "React",
-                    "text": ""
+                    "text": "Para construir una interfaz de usuario rápida e interactiva con el usuario."
                 },
                 {
                     "name": "HTML y CSS",
-                    "text": ""
+                    "text": "Para la estructura y estilo de la página web."
                 },
                 {
                     "name": "ExpressJS",
-                    "text": "Utilicé un servidor en Express para guardar las recetas y cargarlas en la página web."
+                    "text": "Para guardar las recetas en un servidor y cargarlas en la página web."
                 }
             ]
         }
@@ -96,16 +96,16 @@
         "id": 4,
         "title": "Mercado Liebre",
         "image": "/img/logo-mercado-liebre2.jpg",
-        "shortDescription": "",
+        "shortDescription": "Clon del frontend de Mercado Libre.",
         "github": "https://github.com/damianst96/mercado-liebre",
         "link": "https://mercado-liebre-ztrg.onrender.com",
         "description": {
-            "summary": "",
-            "objectives": "",
+            "summary": "Clon del frontend de Mercado Libre desarrollado durante el curso de Digital House. Implementa diseño responsivo y estructura semántica.",
+            "objectives": "El objetivo de este proyecto era aprender a crear la base y estilo de un sitio web atractivo con diseño responsivo para todos los dispositivos.",
             "technologies": [
                 {
                     "name": "HTML y CSS",
-                    "text": ""
+                    "text": "Como estructura y estilo del sitio web."
                 }
             ]
         }
