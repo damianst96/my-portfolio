@@ -14,7 +14,7 @@ router.get('/contacto', mainController.contact);
 router.get('/en', mainController.mainPageEn);
 router.get('/en/about', mainController.aboutEn);
 router.get('/en/projects', mainController.projectsEn);
-router.get('/en/projects:id', mainController.projectDetailEn);
+router.get('/en/projects/:id', mainController.projectDetailEn);
 router.get('/en/skills', mainController.skillsEn);
 router.get('/en/contact', mainController.contactEn);
 

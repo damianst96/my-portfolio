@@ -69,13 +69,9 @@
         "github": "https://github.com/damianst96/recetas-app",
         "link": "",
         "description": {
-            "summary": "",
-            "objectives": "",
+            "summary": "Recetas App es una app de recetas de cocina donde fácilmente se pueden ver distintas recetas filtradas por nacionalidad, dificultad, ingredientes y con un buscador en tiempo real. Fue creada con React en el frontend y las recetas se guardan en un servidor de Express.",
+            "objectives": "El objetivo era mejorar mis habilidades con React y Express creando una página web relacionada a la gastronomía casera, que es algo de lo que me apasiona.",
             "technologies": [
-                {
-                    "name": "JavaScript",
-                    "text": "Para agregarle interactividad al sitio web."
-                },
                 {
                     "name": "React",
                     "text": "Para construir una interfaz de usuario rápida e interactiva con el usuario."
