@@ -1,0 +1,109 @@
+[
+    {
+        "id": 1,
+        "title": "Locos X Formula E",
+        "image": "/img/logo 2024.png",
+        "shortDescription": "Website about my YouTube channel 'Locos X Formula E'.",
+        "github": "https://github.com/damianst96/website-LocosXFormulaE-v2",
+        "link": "https://website-locosxformulae-v2.onrender.com",
+        "description": {
+            "summary": "Website about my YouTube channel, 'Locos X Formula E'. I published news, notes, data and standings from different motorsport categories.",
+            "objectives": "My goal was to share my channel with a website to make motorsport fans to have a place to inform themselves with information easy to understand.",
+            "technologies": [
+                {
+                    "name": "HTML & CSS",
+                    "text": "For the basic structure of the website."
+                },
+                {
+                    "name": "Bootstrap",
+                    "text": "I used Bootstrap as a CSS framework to make a more dynamic and attractive website."
+                }
+            ]
+        }
+    },
+
+    {
+        "id": 2,
+        "title": "Streang",
+        "image": "/img/streang-logo-v2.png",
+        "shortDescription": "An e-commerce platform of videogames and consoles.",
+        "github": "https://github.com/damianst96/grupo_9_Streang",
+        "link": "",
+        "description": {
+            "summary": "Streang is an e-commerce platform developed as a team project during the full-stack web developer course. The site allowes users to register and buy a variety of products, digital and physical, centered mainly in technology and videogames.",
+            "objectives": "Our main goal was to create an easy to use website where users could register and get to a big amount of products related with technology and videogames. The platform needed to support digital and physical products and provide a good shopping experience.",
+            "technologies": [
+                {
+                    "name": "JavaScript",
+                    "text": "To make dynamic interactions on the frontend."
+                },
+                {
+                    "name": "NodeJS y ExpressJS",
+                    "text": "To work with the server logic and the API endpoints."
+                },
+                {
+                    "name": "React",
+                    "text": "To build an interactive user experience."
+                },
+                {
+                    "name": "HTML y CSS",
+                    "text": "For the structure and style of the website."
+                },
+                {
+                    "name": "MySQL",
+                    "text": "Used as a relational database to store products and user data."
+                },
+                {
+                    "name": "Sequelize",
+                    "text": "As an object-relational mapping (ORM) tool for database management."
+                }
+            ]
+        }
+    },
+
+    {
+        "id": 3,
+        "title": "Recetas App",
+        "image": "/img/recetas-app-logo.jpg",
+        "shortDescription": "Recipe platform, with an Express server on the backend and React on the frontend.",
+        "github": "https://github.com/damianst96/recetas-app",
+        "link": "",
+        "description": {
+            "summary": "Recetas App is a recipe app where you can easily see a variety of recipes filtered by nationality, difficulty, ingredients and a real time search engine. It was created with React on the frontend and the recipes are stored in an Express server.",
+            "objectives": "The goal was to improve my skills in React and Express by making a website related with homemade gastronomy, which is something I'm passionate about.",
+            "technologies": [
+                {
+                    "name": "React",
+                    "text": "To build a fast and interactive user interface."
+                },
+                {
+                    "name": "HTML y CSS",
+                    "text": "For the structure and style of the website."
+                },
+                {
+                    "name": "ExpressJS",
+                    "text": "To store the recipes on a server and show them on the website."
+                }
+            ]
+        }
+    },
+
+    {
+        "id": 4,
+        "title": "Mercado Liebre",
+        "image": "/img/logo-mercado-liebre2.jpg",
+        "shortDescription": "Clone of Mercado Libre's frontend page.",
+        "github": "https://github.com/damianst96/mercado-liebre",
+        "link": "https://mercado-liebre-ztrg.onrender.com",
+        "description": {
+            "summary": "Clone of Mercado Libre's frontend developed during the Digital House course. It has a responsive design and semantic structure.",
+            "objectives": "The goal of this project was learning to create the base and style of an attractive website with responsive design for every device.",
+            "technologies": [
+                {
+                    "name": "HTML y CSS",
+                    "text": "For the structure and style of the website."
+                }
+            ]
+        }
+    }
+]

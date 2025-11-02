@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+    <%- include('../partials/head') %>
+
+    <%- include('../partials/header-en') %>
+
+    <h1 class="contenido-principal__titulo">My Projects</h1>
+
+    <div class="cards">
+          <% for( let i = 0; i < projectsEn.length; i++ ) { %>
+            <div class="card" style="width: 18rem; border: solid 3px black;">
+              <img src="<%= projectsEn[i].image %>" class="card-img" alt="...">
+              <div class="card-body">
+                <h4 class="card-title"><%= projectsEn[i].title %></h4>
+                <p class="card-text"><%= projectsEn[i].shortDescription %></p>
+                <a href="<%= projectsEn[i].github %>" target="_blank" class="btn btn-primary">GitHub</a>
+                <a href="/en/projects/<%= projectsEn[i].id %>" class="btn btn-primary">Más Info</a>
+              </div>
+            </div>
+          <% } %>
+    </div>
+
+</html>

@@ -4,6 +4,9 @@ const fs = require("fs");
 const projectsPath = fs.readFileSync(path.join(__dirname, '../data/projects-es.json'), 'utf-8');
 const projects = JSON.parse(projectsPath);
 
+const projectsPathEn = fs.readFileSync(path.join(__dirname, '../data/projects-en.json'), 'utf-8');
+const projectsEn = JSON.parse(projectsPathEn);
+
 const controller = {
     /* ENGLISH */
     mainPage: function(req, res){
@@ -45,11 +48,16 @@ const controller = {
     },
 
     projectsEn: function(req, res){
-        res.render("en/projects-en");
+        res.render("en/projects-en", {projectsEn});
     },
 
     projectDetailEn: function(req, res){
-
+        const project = projectsEn.find(project => project.id == req.params.id);
+        if (project){
+            res.render('en/projectDetail-en', {project: project});
+        } else {
+            res.redirect('/404');
+        }
     },
 
     skillsEn: function(req, res){
